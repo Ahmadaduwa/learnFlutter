@@ -1,16 +1,25 @@
 # flutter_application_3
+# flutter_application_3_w6 — Contact List (In-Memory)
 
-A new Flutter project.
+Simple contact list that ships with sample avatars, allows adding new people, and shows a detail screen.
 
-## Getting Started
+## Features
+- Preloaded contacts with circular avatars from `assets/images/`.
+- Add contact form with validation for name and Thai-style phone numbers.
+- Detail screen displays the selected contact image, name, and phone.
+- Navigation via named routes (`/`, `/second`, `/addPerson`).
 
-This project is a starting point for a Flutter application.
+## Run
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Notes
+- Contacts are kept in memory only; restarting the app resets data.
+- Ensure the images under `assets/images/` exist (e.g., `ahmad.jpg`, `thankrit.gif`, `niti.jpg`, `profile.jpg`).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notable Files
+- `lib/main.dart` — home list, navigation, add button.
+- `lib/AddPerson.dart` — form and validation.
+- `lib/secondScreen.dart` — contact detail view.

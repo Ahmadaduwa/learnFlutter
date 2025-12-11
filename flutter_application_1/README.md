@@ -1,16 +1,22 @@
-# flutter_application_1
+# flutter_application_1 — Namer App
 
-A new Flutter project.
+Word-pair generator with favorites, built from the Flutter codelab and wired with Provider state.
 
-## Getting Started
+## Features
+- Generate random word pairs and like/unlike them.
+- View your favorites list; selections persist in memory during the session.
+- Responsive layout using `NavigationRail` for wide screens.
+- State managed with `ChangeNotifier` + `Provider`.
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter 3.9
+- Packages: `english_words`, `provider`.
 
-A few resources to get you started if this is your first Flutter project:
+## Run
+```bash
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notable Files
+- `lib/main.dart` — app entry, navigation rail, generator, favorites list.

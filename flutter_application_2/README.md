@@ -1,16 +1,17 @@
-# flutter_application_3
+# flutter_application_2 — Counter
 
-A new Flutter project.
+Minimal counter app with a green theme and Thai prompt text.
 
-## Getting Started
+## Features
+- Floating action button increments the counter.
+- Simple scaffold layout with centered display.
+- Uses Material theming with a custom primary color.
 
-This project is a starting point for a Flutter application.
+## Run
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notable File
+- `lib/main.dart` — app entry and counter UI.
