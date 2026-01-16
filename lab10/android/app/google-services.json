@@ -1,0 +1,33 @@
+{
+  "project_info": {
+    "project_number": "308653742588",
+    "project_id": "contact-app-70f90",
+    "storage_bucket": "contact-app-70f90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308653742588:android:6fbb3c59b527b499363a79",
+        "android_client_info": {
+          "package_name": "com.example.contact_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM0hWAg9BCbcpOVRHECOI9ty3gePleat4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        },
+        "database_service": {
+          "status": 2,
+          "firebase_url": "https://contact-app-70f90-default-rtdb.asia-southeast1.firebasedatabase.app"
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,36 @@
+Analyzing lab8...                                               
+
+   info - Don't invoke 'print' in production code - lib\main.dart:23:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\repositories\contact_repository.dart:103:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\repositories\contact_repository.dart:130:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\repositories\contact_repository.dart:146:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\repositories\contact_repository.dart:155:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\add_person_screen.dart:49:48 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\edit_person_screen.dart:53:48 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:36:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:45:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:78:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:82:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\screens\home_screen.dart:143:30 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:220:15 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:236:17 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:247:17 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:252:17 - avoid_print
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:267:19 - avoid_print
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:268:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:269:40 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:278:17 - avoid_print
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:280:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:281:40 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\screens\home_screen.dart:290:17 - avoid_print
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:292:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:293:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:316:38 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:318:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:328:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:337:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\home_screen.dart:457:52 - use_build_context_synchronously
+   info - The imported package 'flutter_application_3' isn't a dependency of the importing package - test\widget_test.dart:11:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:flutter_application_3/main.dart' - test\widget_test.dart:11:8 - uri_does_not_exist
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
